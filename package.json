@@ -1,0 +1,30 @@
+{
+  "name": "admin-panel-ejs",
+  "version": "1.0.0",
+  "description": "Bootstrap Admin Panel with EJS templates - Sneat inspired design",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "admin",
+    "panel",
+    "bootstrap",
+    "ejs",
+    "dashboard",
+    "template",
+    "sneat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+

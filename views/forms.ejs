@@ -1,0 +1,540 @@
+<%- include('partials/header', { title: title, showSidebar: true, showNavbar: true }) %>
+
+<div class="container-fluid">
+    <!-- Page Header -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <h4 class="fw-bold py-3 mb-4">
+                <span class="text-muted fw-light">Forms /</span> Form Elements
+            </h4>
+        </div>
+    </div>
+    
+    <!-- Alert Container -->
+    <div id="alert-container"></div>
+    
+    <!-- Basic Form Elements -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Basic Inputs</h5>
+                </div>
+                <div class="card-body">
+                    <form id="basicForm" class="needs-validation" novalidate>
+                        <div class="mb-3">
+                            <label for="basicInput" class="form-label">Basic Input</label>
+                            <input type="text" class="form-control" id="basicInput" placeholder="Enter text">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="emailInput" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="emailInput" placeholder="Enter email" required>
+                            <div class="invalid-feedback">
+                                Please provide a valid email.
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="passwordInput" class="form-label">Password</label>
+                            <div class="input-group">
+                                <input type="password" class="form-control" id="passwordInput" placeholder="Enter password" required>
+                                <button class="btn btn-outline-secondary" type="button" id="toggleBasicPassword">
+                                    <i class="bx bx-hide"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="numberInput" class="form-label">Number</label>
+                            <input type="number" class="form-control" id="numberInput" placeholder="Enter number" min="0" max="100">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="phoneInput" class="form-label">Phone</label>
+                            <input type="tel" class="form-control" id="phoneInput" placeholder="+1 (555) 000-0000">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="urlInput" class="form-label">URL</label>
+                            <input type="url" class="form-control" id="urlInput" placeholder="https://example.com">
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Submit Basic Form</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Input Groups</h5>
+                </div>
+                <div class="card-body">
+                    <form id="inputGroupForm">
+                        <div class="mb-3">
+                            <label for="usernameInput" class="form-label">Username</label>
+                            <div class="input-group">
+                                <span class="input-group-text">@</span>
+                                <input type="text" class="form-control" id="usernameInput" placeholder="Username">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="websiteInput" class="form-label">Website</label>
+                            <div class="input-group">
+                                <span class="input-group-text">https://</span>
+                                <input type="text" class="form-control" id="websiteInput" placeholder="www.example.com">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="priceInput" class="form-label">Price</label>
+                            <div class="input-group">
+                                <span class="input-group-text">$</span>
+                                <input type="number" class="form-control" id="priceInput" placeholder="0.00" step="0.01">
+                                <span class="input-group-text">.00</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="searchInput" class="form-label">Search</label>
+                            <div class="input-group">
+                                <input type="text" class="form-control" id="searchInput" placeholder="Search...">
+                                <button class="btn btn-outline-secondary" type="button">
+                                    <i class="bx bx-search"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="fileInput" class="form-label">File Upload</label>
+                            <div class="input-group">
+                                <input type="file" class="form-control" id="fileInput">
+                                <button class="btn btn-outline-secondary" type="button">Upload</button>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-success">Submit Input Groups</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Advanced Form Elements -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Select & Textarea</h5>
+                </div>
+                <div class="card-body">
+                    <form id="selectForm">
+                        <div class="mb-3">
+                            <label for="countrySelect" class="form-label">Country</label>
+                            <select class="form-select" id="countrySelect" required>
+                                <option value="">Choose country...</option>
+                                <option value="us">United States</option>
+                                <option value="uk">United Kingdom</option>
+                                <option value="ca">Canada</option>
+                                <option value="au">Australia</option>
+                                <option value="de">Germany</option>
+                                <option value="fr">France</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="multiSelect" class="form-label">Multiple Select</label>
+                            <select class="form-select" id="multiSelect" multiple>
+                                <option value="html">HTML</option>
+                                <option value="css">CSS</option>
+                                <option value="js">JavaScript</option>
+                                <option value="react">React</option>
+                                <option value="vue">Vue.js</option>
+                                <option value="angular">Angular</option>
+                            </select>
+                            <div class="form-text">Hold Ctrl (or Cmd) to select multiple options</div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="messageTextarea" class="form-label">Message</label>
+                            <textarea class="form-control" id="messageTextarea" rows="4" placeholder="Enter your message..."></textarea>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="rangeInput" class="form-label">Range</label>
+                            <input type="range" class="form-range" id="rangeInput" min="0" max="100" value="50">
+                            <div class="d-flex justify-content-between">
+                                <small>0</small>
+                                <small id="rangeValue">50</small>
+                                <small>100</small>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-info">Submit Select Form</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Checkboxes & Radios</h5>
+                </div>
+                <div class="card-body">
+                    <form id="checkboxForm">
+                        <div class="mb-3">
+                            <label class="form-label">Interests</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="sports" id="sportsCheck">
+                                <label class="form-check-label" for="sportsCheck">Sports</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="music" id="musicCheck">
+                                <label class="form-check-label" for="musicCheck">Music</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="travel" id="travelCheck">
+                                <label class="form-check-label" for="travelCheck">Travel</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="technology" id="techCheck">
+                                <label class="form-check-label" for="techCheck">Technology</label>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label">Gender</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" value="male" id="maleRadio">
+                                <label class="form-check-label" for="maleRadio">Male</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" value="female" id="femaleRadio">
+                                <label class="form-check-label" for="femaleRadio">Female</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" value="other" id="otherRadio">
+                                <label class="form-check-label" for="otherRadio">Other</label>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="notificationsSwitch">
+                                <label class="form-check-label" for="notificationsSwitch">Enable Notifications</label>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="marketingSwitch">
+                                <label class="form-check-label" for="marketingSwitch">Marketing Emails</label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-warning">Submit Checkbox Form</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Date and Time Inputs -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Date & Time</h5>
+                </div>
+                <div class="card-body">
+                    <form id="dateTimeForm">
+                        <div class="mb-3">
+                            <label for="dateInput" class="form-label">Date</label>
+                            <input type="date" class="form-control" id="dateInput">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="timeInput" class="form-label">Time</label>
+                            <input type="time" class="form-control" id="timeInput">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="datetimeInput" class="form-label">Date & Time</label>
+                            <input type="datetime-local" class="form-control" id="datetimeInput">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="monthInput" class="form-label">Month</label>
+                            <input type="month" class="form-control" id="monthInput">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="weekInput" class="form-label">Week</label>
+                            <input type="week" class="form-control" id="weekInput">
+                        </div>
+                        
+                        <button type="submit" class="btn btn-danger">Submit Date Form</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Color & Advanced</h5>
+                </div>
+                <div class="card-body">
+                    <form id="advancedForm">
+                        <div class="mb-3">
+                            <label for="colorInput" class="form-label">Color Picker</label>
+                            <input type="color" class="form-control form-control-color" id="colorInput" value="#696cff">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="hiddenInput" class="form-label">Hidden Input (check console)</label>
+                            <input type="hidden" id="hiddenInput" value="hidden-value">
+                            <input type="text" class="form-control" placeholder="This represents a hidden field" readonly>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="readonlyInput" class="form-label">Readonly Input</label>
+                            <input type="text" class="form-control" id="readonlyInput" value="This is readonly" readonly>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="disabledInput" class="form-label">Disabled Input</label>
+                            <input type="text" class="form-control" id="disabledInput" value="This is disabled" disabled>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="floatingInput" class="form-label">Floating Label</label>
+                            <div class="form-floating">
+                                <input type="text" class="form-control" id="floatingInput" placeholder="Floating label">
+                                <label for="floatingInput">Floating label</label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-dark">Submit Advanced Form</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Form Validation Example -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Complete Form with Validation</h5>
+                </div>
+                <div class="card-body">
+                    <form id="completeForm" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="firstName" class="form-label">First Name *</label>
+                                    <input type="text" class="form-control" id="firstName" required>
+                                    <div class="invalid-feedback">Please provide a first name.</div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="lastName" class="form-label">Last Name *</label>
+                                    <input type="text" class="form-control" id="lastName" required>
+                                    <div class="invalid-feedback">Please provide a last name.</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="completeEmail" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="completeEmail" required>
+                                    <div class="invalid-feedback">Please provide a valid email.</div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="completePhone" class="form-label">Phone</label>
+                                    <input type="tel" class="form-control" id="completePhone">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="address" class="form-label">Address</label>
+                            <input type="text" class="form-control" id="address" placeholder="1234 Main St">
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="city" class="form-label">City</label>
+                                    <input type="text" class="form-control" id="city">
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label for="state" class="form-label">State</label>
+                                    <select class="form-select" id="state">
+                                        <option value="">Choose...</option>
+                                        <option value="CA">California</option>
+                                        <option value="NY">New York</option>
+                                        <option value="TX">Texas</option>
+                                        <option value="FL">Florida</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-md-2">
+                                <div class="mb-3">
+                                    <label for="zip" class="form-label">Zip</label>
+                                    <input type="text" class="form-control" id="zip">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                                <label class="form-check-label" for="agreeTerms">
+                                    Agree to terms and conditions *
+                                </label>
+                                <div class="invalid-feedback">You must agree before submitting.</div>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary me-2" id="completeFormBtn" data-original-text="Submit Complete Form">
+                            Submit Complete Form
+                        </button>
+                        <button type="reset" class="btn btn-outline-secondary">Reset</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Password toggle for basic form
+    const toggleBasicPassword = document.getElementById('toggleBasicPassword');
+    const passwordInput = document.getElementById('passwordInput');
+    
+    toggleBasicPassword.addEventListener('click', function() {
+        const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+        passwordInput.setAttribute('type', type);
+        
+        const icon = this.querySelector('i');
+        icon.classList.toggle('bx-hide');
+        icon.classList.toggle('bx-show');
+    });
+    
+    // Range input value display
+    const rangeInput = document.getElementById('rangeInput');
+    const rangeValue = document.getElementById('rangeValue');
+    
+    rangeInput.addEventListener('input', function() {
+        rangeValue.textContent = this.value;
+    });
+    
+    // Phone number formatting
+    const phoneInput = document.getElementById('phoneInput');
+    phoneInput.addEventListener('input', function() {
+        let value = this.value.replace(/\D/g, '');
+        if (value.length >= 6) {
+            value = value.replace(/(\d{1})(\d{3})(\d{3})(\d{4})/, '+$1 ($2) $3-$4');
+        } else if (value.length >= 3) {
+            value = value.replace(/(\d{1})(\d{3})/, '+$1 ($2)');
+        }
+        this.value = value;
+    });
+    
+    // Form submissions
+    const forms = ['basicForm', 'inputGroupForm', 'selectForm', 'checkboxForm', 'dateTimeForm', 'advancedForm'];
+    
+    forms.forEach(formId => {
+        const form = document.getElementById(formId);
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                showAlert(`${formId} submitted successfully!`, 'success');
+            });
+        }
+    });
+    
+    // Complete form with validation
+    const completeForm = document.getElementById('completeForm');
+    const completeFormBtn = document.getElementById('completeFormBtn');
+    
+    completeForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        if (this.checkValidity()) {
+            setButtonLoading(completeFormBtn, true);
+            
+            setTimeout(() => {
+                showAlert('Complete form submitted successfully!', 'success');
+                setButtonLoading(completeFormBtn, false);
+                this.reset();
+                this.classList.remove('was-validated');
+            }, 2000);
+        } else {
+            this.classList.add('was-validated');
+        }
+    });
+    
+    // Color input change
+    const colorInput = document.getElementById('colorInput');
+    colorInput.addEventListener('change', function() {
+        showAlert(`Color changed to: ${this.value}`, 'info');
+    });
+});
+</script>
+
+<style>
+.form-control-color {
+    width: 3rem;
+    height: calc(2.25rem + 2px);
+}
+
+.form-floating > .form-control {
+    height: calc(3.5rem + 2px);
+    padding: 1rem 0.75rem;
+}
+
+.form-floating > label {
+    padding: 1rem 0.75rem;
+}
+
+.input-group .btn {
+    border-left: none;
+}
+
+.input-group .form-control:focus + .btn {
+    border-color: var(--primary-color);
+}
+
+.form-range {
+    margin-bottom: 0.5rem;
+}
+
+.form-check-input:checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(105, 108, 255, 0.25);
+}
+</style>
+
+<%- include('partials/footer') %>
+

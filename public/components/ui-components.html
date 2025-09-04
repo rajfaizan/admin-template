@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Components Reference - Admin Panel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container py-5">
+        <h1 class="mb-4">UI Components Reference</h1>
+        <p class="lead mb-5">Ready-to-use UI components for your admin panel</p>
+        
+        <!-- Buttons Section -->
+        <section class="mb-5">
+            <h2 class="mb-3">Buttons</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Primary Buttons</h4>
+                    <div class="mb-3">
+                        <button class="btn btn-primary me-2">Primary</button>
+                        <button class="btn btn-primary btn-lg">Large Primary</button>
+                    </div>
+                    <pre class="bg-light p-3 rounded"><code>&lt;button class="btn btn-primary"&gt;Primary&lt;/button&gt;
+&lt;button class="btn btn-primary btn-lg"&gt;Large Primary&lt;/button&gt;</code></pre>
+                </div>
+                <div class="col-md-6">
+                    <h4>Secondary Buttons</h4>
+                    <div class="mb-3">
+                        <button class="btn btn-outline-secondary me-2">Secondary</button>
+                        <button class="btn btn-success me-2">Success</button>
+                        <button class="btn btn-danger">Danger</button>
+                    </div>
+                    <pre class="bg-light p-3 rounded"><code>&lt;button class="btn btn-outline-secondary"&gt;Secondary&lt;/button&gt;
+&lt;button class="btn btn-success"&gt;Success&lt;/button&gt;
+&lt;button class="btn btn-danger"&gt;Danger&lt;/button&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Cards Section -->
+        <section class="mb-5">
+            <h2 class="mb-3">Cards</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="card-title mb-0">Basic Card</h5>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">This is a basic card with header and body content.</p>
+                            <button class="btn btn-primary">Action</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <pre class="bg-light p-3 rounded h-100"><code>&lt;div class="card"&gt;
+    &lt;div class="card-header"&gt;
+        &lt;h5 class="card-title mb-0"&gt;Basic Card&lt;/h5&gt;
+    &lt;/div&gt;
+    &lt;div class="card-body"&gt;
+        &lt;p class="card-text"&gt;This is a basic card with header and body content.&lt;/p&gt;
+        &lt;button class="btn btn-primary"&gt;Action&lt;/button&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Statistics Cards -->
+        <section class="mb-5">
+            <h2 class="mb-3">Statistics Cards</h2>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <div class="card-info">
+                                    <p class="card-text">Total Users</p>
+                                    <div class="d-flex align-items-end mb-2">
+                                        <h4 class="card-title mb-0 me-2">21,459</h4>
+                                        <small class="text-success fw-semibold">
+                                            <i class="bx bx-up-arrow-alt"></i>
+                                            +29%
+                                        </small>
+                                    </div>
+                                </div>
+                                <div class="card-icon">
+                                    <span class="badge bg-label-primary rounded p-2">
+                                        <i class="bx bx-user bx-sm"></i>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <pre class="bg-light p-3 rounded h-100"><code>&lt;div class="card"&gt;
+    &lt;div class="card-body"&gt;
+        &lt;div class="d-flex justify-content-between"&gt;
+            &lt;div class="card-info"&gt;
+                &lt;p class="card-text"&gt;Total Users&lt;/p&gt;
+                &lt;div class="d-flex align-items-end mb-2"&gt;
+                    &lt;h4 class="card-title mb-0 me-2"&gt;21,459&lt;/h4&gt;
+                    &lt;small class="text-success fw-semibold"&gt;
+                        &lt;i class="bx bx-up-arrow-alt"&gt;&lt;/i&gt;
+                        +29%
+                    &lt;/small&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class="card-icon"&gt;
+                &lt;span class="badge bg-label-primary rounded p-2"&gt;
+                    &lt;i class="bx bx-user bx-sm"&gt;&lt;/i&gt;
+                &lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Form Components -->
+        <section class="mb-5">
+            <h2 class="mb-3">Form Components</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Input with Icon</h4>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text"><i class="bx bx-user"></i></span>
+                        <input type="text" class="form-control" placeholder="Username">
+                    </div>
+                    
+                    <h4>Select Dropdown</h4>
+                    <select class="form-select mb-3">
+                        <option selected>Choose option...</option>
+                        <option value="1">Option 1</option>
+                        <option value="2">Option 2</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <pre class="bg-light p-3 rounded"><code>&lt;!-- Input with Icon --&gt;
+&lt;div class="input-group"&gt;
+    &lt;span class="input-group-text"&gt;&lt;i class="bx bx-user"&gt;&lt;/i&gt;&lt;/span&gt;
+    &lt;input type="text" class="form-control" placeholder="Username"&gt;
+&lt;/div&gt;
+
+&lt;!-- Select Dropdown --&gt;
+&lt;select class="form-select"&gt;
+    &lt;option selected&gt;Choose option...&lt;/option&gt;
+    &lt;option value="1"&gt;Option 1&lt;/option&gt;
+    &lt;option value="2"&gt;Option 2&lt;/option&gt;
+&lt;/select&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Alerts -->
+        <section class="mb-5">
+            <h2 class="mb-3">Alerts</h2>
+            <div class="alert alert-primary" role="alert">
+                <i class="bx bx-info-circle me-2"></i>
+                This is a primary alert with an icon!
+            </div>
+            <div class="alert alert-success" role="alert">
+                <i class="bx bx-check-circle me-2"></i>
+                This is a success alert with an icon!
+            </div>
+            <div class="alert alert-warning" role="alert">
+                <i class="bx bx-error me-2"></i>
+                This is a warning alert with an icon!
+            </div>
+            <div class="alert alert-danger" role="alert">
+                <i class="bx bx-x-circle me-2"></i>
+                This is a danger alert with an icon!
+            </div>
+            
+            <pre class="bg-light p-3 rounded"><code>&lt;div class="alert alert-primary" role="alert"&gt;
+    &lt;i class="bx bx-info-circle me-2"&gt;&lt;/i&gt;
+    This is a primary alert with an icon!
+&lt;/div&gt;</code></pre>
+        </section>
+        
+        <!-- Badges -->
+        <section class="mb-5">
+            <h2 class="mb-3">Badges</h2>
+            <div class="mb-3">
+                <span class="badge bg-primary me-2">Primary</span>
+                <span class="badge bg-success me-2">Success</span>
+                <span class="badge bg-warning me-2">Warning</span>
+                <span class="badge bg-danger me-2">Danger</span>
+                <span class="badge bg-info me-2">Info</span>
+                <span class="badge bg-secondary">Secondary</span>
+            </div>
+            <pre class="bg-light p-3 rounded"><code>&lt;span class="badge bg-primary"&gt;Primary&lt;/span&gt;
+&lt;span class="badge bg-success"&gt;Success&lt;/span&gt;
+&lt;span class="badge bg-warning"&gt;Warning&lt;/span&gt;</code></pre>
+        </section>
+        
+        <!-- Progress Bars -->
+        <section class="mb-5">
+            <h2 class="mb-3">Progress Bars</h2>
+            <div class="mb-3">
+                <div class="progress mb-2">
+                    <div class="progress-bar" role="progressbar" style="width: 25%"></div>
+                </div>
+                <div class="progress mb-2">
+                    <div class="progress-bar bg-success" role="progressbar" style="width: 50%"></div>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar bg-warning" role="progressbar" style="width: 75%"></div>
+                </div>
+            </div>
+            <pre class="bg-light p-3 rounded"><code>&lt;div class="progress"&gt;
+    &lt;div class="progress-bar" role="progressbar" style="width: 25%"&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        </section>
+        
+        <!-- Tables -->
+        <section class="mb-5">
+            <h2 class="mb-3">Tables</h2>
+            <div class="table-responsive">
+                <table class="table table-borderless">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>John Doe</td>
+                            <td>john@example.com</td>
+                            <td><span class="badge bg-success">Active</span></td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-primary me-1">
+                                    <i class="bx bx-edit-alt"></i>
+                                </button>
+                                <button class="btn btn-sm btn-outline-danger">
+                                    <i class="bx bx-trash"></i>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <pre class="bg-light p-3 rounded"><code>&lt;div class="table-responsive"&gt;
+    &lt;table class="table table-borderless"&gt;
+        &lt;thead&gt;
+            &lt;tr&gt;
+                &lt;th&gt;Name&lt;/th&gt;
+                &lt;th&gt;Email&lt;/th&gt;
+                &lt;th&gt;Status&lt;/th&gt;
+                &lt;th&gt;Actions&lt;/th&gt;
+            &lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+            &lt;tr&gt;
+                &lt;td&gt;John Doe&lt;/td&gt;
+                &lt;td&gt;john@example.com&lt;/td&gt;
+                &lt;td&gt;&lt;span class="badge bg-success"&gt;Active&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;
+                    &lt;button class="btn btn-sm btn-outline-primary"&gt;
+                        &lt;i class="bx bx-edit-alt"&gt;&lt;/i&gt;
+                    &lt;/button&gt;
+                &lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/tbody&gt;
+    &lt;/table&gt;
+&lt;/div&gt;</code></pre>
+        </section>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
